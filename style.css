@@ -1,0 +1,38 @@
+
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: darkcyan;}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px   ;
+}
+.minus-btn, .add-btn{
+    width: 50px;
+    height: 50px;
+    background-color: cornsilk;
+    border-radius: 50%;
+    padding: 10px;
+    font-size: 25px;
+    
+}
+.count{
+    
+    font-size: 20px;
+}
+.reset-btn{
+    margin-top: 20px;
+    width: 200px;
+    height: 50px;
+    background-color: cornsilk;
+    color: black;
+    border-radius: 20px;
+    font-size: 20px;
+    
+}
